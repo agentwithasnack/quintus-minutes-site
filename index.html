@@ -81,7 +81,7 @@
 <!-- ═══════════════════════ PRIVACY POLICY ═══════════════════════ -->
 <section id="privacy">
   <h2>Privacy Policy</h2>
-  <p><strong>Last updated:</strong> October 29, 2026</p>
+  <p><strong>Last updated:</strong> December 16, 2026</p>
 
   <h3>Introduction</h3>
   <p>Quintus Minutes (&ldquo;the App&rdquo;) is a <strong>fully on-device</strong> lecture, meeting
@@ -145,8 +145,9 @@
   <p>On first setup, the App downloads <strong>static, openly published AI model files</strong> so
   that transcription and summarization can run fully offline afterward:</p>
   <ul>
-    <li><strong>Hugging Face</strong> — the transcription models (Whisper) and, optionally, the
-        summarization model (official Gemma model)</li>
+    <li><strong>Hugging Face</strong> — the transcription models (Parakeet or Whisper) and,
+        optionally, the summarization model (official Gemma model) and the search model (MiniLM,
+        used to find passages within your own recordings)</li>
     <li><strong>GitHub Releases</strong> — the voice-activity-detection model and additional
         transcription model files</li>
   </ul>
@@ -171,6 +172,13 @@
   you export yourself.</p>
   <p><strong>Uninstalling the App removes all of the above permanently.</strong> The App has no
   hidden backups and no sync.</p>
+  <p>This policy applies to the Android version and to the iPhone and iPad version of the App
+  alike. On Android, the App is excluded from the system backup. On iPhone and iPad, the App
+  excludes its recordings, transcripts, summaries and AI models from iCloud Backup and from device
+  backups made with a computer. As a consequence, this content does not move to a new device on
+  its own: export what you want to keep before you switch devices. Only the App&rsquo;s settings
+  (such as language and theme) may be part of an iPhone or iPad backup; they contain no recorded
+  or transcribed content.</p>
 
   <h3>4. AI-Generated Content</h3>
   <p>Transcripts and summaries in this App are <strong>generated automatically by on-device AI
